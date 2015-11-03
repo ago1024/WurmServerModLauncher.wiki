@@ -22,6 +22,14 @@ If more than one mod changes the contents of a method there's obviously no guara
 
 The init() method should be used to register hooks. The hooks will rename some methods so any code that expects a methods body to contain certain code may not find it anymore.
 
+## ServerStartedListener
+
+A mod can implement the ServerStartedListener to get notified if Server.startRunning() has been run successfully. This can be used to cahnge some server variables like spells, register new item or creature templates. This listener will only be called once.
+
+## PlayerMessageListener
+
+A mod can receive all messages sent from the players. This can be used to implement custom server commands. The server will skip the message if the listener method returns true.
+
 # Hooks
 
 Many modifications can be achieved by doing certain things before or after a server method is called. This can be done by installing hooks. The hooks are actually wrapper methods that are called instead of the original method.
