@@ -5,22 +5,23 @@ Wurm Unlimited Mod Launcher
 
 ModLauncher for WurmUnlimited + a few simple mods:
 
-*Mod to remove priest restrictions
-*Mod to avoid crop growing to weeds
+* Mod to remove priest restrictions
+* Mod to avoid crop growing to weeds
 
 How to write a simple Mod
 =========================
 
-*A descriptor modname.properties must exist in folder mods
-*The descriptor must contain a line "classname=ClassName" which points to main class of the mod
-*The descriptor must contain a line "classpath=libfile.jar" which points to the required libraries in mods/modname (comma separated)
+* A descriptor modname.properties must exist in folder mods
+* The descriptor must contain a line "classname=ClassName" which points to main class of the mod
+* The descriptor must contain a line "classpath=libfile.jar" which points to the required libraries in mods/modname (comma separated)
+
 classname=org.gotti.wurmunlimited.mods.cropmod.CropMod
 classpath=cropmod.jar
 disableWeeds=true
 
-*The filesystem should look like this: mods  ->  cropmod.properties  ->  cropmod  ->  cropmod.jar
-*Mods must implement org.gotti.wurmunlimited.modloader.interfaces.WurmMod
-*If configuration options from the descriptor are supported then Configurable must be implemented too
+* The filesystem should look like this: mods  ->  cropmod.properties  ->  cropmod  ->  cropmod.jar
+* Mods must implement org.gotti.wurmunlimited.modloader.interfaces.WurmMod
+* If configuration options from the descriptor are supported then Configurable must be implemented too
 
     public class CropMod implements WurmMod, Configurable
     {
