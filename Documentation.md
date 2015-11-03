@@ -23,6 +23,7 @@ disableWeeds=true
 * Mods must implement org.gotti.wurmunlimited.modloader.interfaces.WurmMod
 * If configuration options from the descriptor are supported then Configurable must be implemented too
 
+
     public class CropMod implements WurmMod, Configurable
     {
     private boolean disableWeeds = true;
