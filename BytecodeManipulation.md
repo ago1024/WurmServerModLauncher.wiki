@@ -88,7 +88,7 @@ The replacement is actually quite "simple"
 1013: aload           cultist
 1015: aload           meditation
 1017: invokestatic    net/xyp/wurmunlimited/mods/medmod/MedMod.getMayIncreaseLevel:(Lcom/wurmonline/server/players/Cultist;Lcom/wurmonline/server/skills/Skill;)Z
-1020: ifle            1066
+1020: ifeq            1066
 1023: nop            
 ...
 1046: nop            
@@ -168,7 +168,7 @@ bytecode.addInvokestatic(classPool.get(this.getClass().getName()), "mayIncreaseL
 // now add some NOPs to fill the gap between current code and the jump at the end
 // We add nops first to keep the jump offset the same
 bytecode.addGap(search.length - bytecode.length() - 3);         // 1020-1043: nop
-bytecode.add(Bytecode.IFEQ);                                    // 1044: ifle            1066 (+22)
+bytecode.add(Bytecode.IFEQ);                                    // 1044: ifeq            1066 (+22)
 bytecode.add(0, 22);                                            //                       Jump target
 byte[] replacement = bytecode.get();
 
