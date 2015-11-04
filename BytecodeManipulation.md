@@ -88,6 +88,7 @@ The replacement is actually quite "simple"
 1013: aload           cultist
 1015: aload           meditation
 1017: invokestatic    net/xyp/wurmunlimited/mods/medmod/MedMod.getMayIncreaseLevel:(Lcom/wurmonline/server/players/Cultist;Lcom/wurmonline/server/skills/Skill;)Z
+1020: ifle            1066
 1023: nop            
 ...
 1046: nop            
