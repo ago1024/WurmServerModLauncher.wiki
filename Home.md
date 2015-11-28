@@ -1,5 +1,20 @@
-# WurmAPI
+# WurmServerModLauncher
 
-Java API for Wurm Unlimited, allowing programmers to create and edit their own WU maps of any kind and size.
+Wurm Unlimited Mod Launcher
 
-WurmAPI preparation is very simple - just clone repository, open it in your favourite IDE, add "lib" folder as libraries path and done!
+ModLauncher for WurmUnlimited and a set of mods
+
+* BagOfHolding: magicly increase the size of containers
+* CreatureAgeMod: Animals grow up faster
+* CropMod: Prevent crops from overgrowing
+* HarvestHelper: Get exact season start times
+* InbreedWarning: Receive a warning when breeding related animals
+* ServerPacks: Provides additional pack download service for mods
+* SpellMod: Gives priests all spells and removes priest restrictions
+
+Demo status (conversions of other mods for demonstration and testing purposes): 
+
+* CreatureDemo: AbsolutlyNobodys creature mods
+* DigToGround: Dig to ground, dredge to ship (or ground)
+* HitchingPost: Arkoniks Hitchingpost mod
+
