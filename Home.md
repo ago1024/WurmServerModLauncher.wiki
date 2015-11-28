@@ -4,17 +4,17 @@ Wurm Unlimited Mod Launcher
 
 ModLauncher for WurmUnlimited and a set of mods
 
-* BagOfHolding: magicly increase the size of containers
-* CreatureAgeMod: Animals grow up faster
-* CropMod: Prevent crops from overgrowing
-* HarvestHelper: Get exact season start times
-* InbreedWarning: Receive a warning when breeding related animals
-* ServerPacks: Provides additional pack download service for mods
-* SpellMod: Gives priests all spells and removes priest restrictions
+* [[BagOfHolding|Mods/BagOfHolding]] magicly increase the size of containers
+* [[CreatureAgeMod|Mods/CreatureAgeMod]] Animals grow up faster
+* [[CropMod|Mods/CropMod]] Prevent crops from overgrowing
+* [[HarvestHelper|Mods/HarvestHelper]] Get exact season start times
+* [[InbreedWarning|Mods/InbreedWarning]] Receive a warning when breeding related animals
+* [[ServerPacks|Mods/ServerPacks]] Provides additional pack download service for mods
+* [[SpellMod|Mods/SpellMod]] Gives priests all spells and removes priest restrictions
 
 Demo status (conversions of other mods for demonstration and testing purposes): 
 
-* CreatureDemo: AbsolutlyNobodys creature mods
-* DigToGround: Dig to ground, dredge to ship (or ground)
-* HitchingPost: Arkoniks Hitchingpost mod
+* [[CreatureDemo|Mods/CreatureDemo]] AbsolutlyNobodys creature mods
+* [[DigToGround|Mods/DigToGround]] Dig to ground, dredge to ship (or ground)
+* [[HitchingPost|Mods/HitchingPost]] Arkoniks Hitchingpost mod
 
