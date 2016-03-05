@@ -17,6 +17,6 @@ Demo status (conversions of other mods for demonstration and testing purposes):
 
 * [[CreatureDemo|Mods/CreatureDemo]] AbsolutelyNobodys creature mods
 * [[DigToGround|Mods/DigToGround]] Dig to ground, dredge to ship (or ground)
-* [[HitchingPost|Mods/HitchingPost]] Arkoniks Hitchingpost mod
-* [[ActionDemo|Mods/ActionDemo]] Deom for showcasing ModActions
+* [[HitchingPost|Mods/HitchingPost]] Arkoniks Hitching post mod
+* [[ActionDemo|Mods/ActionDemo]] Demo for showcasing ModActions
 
