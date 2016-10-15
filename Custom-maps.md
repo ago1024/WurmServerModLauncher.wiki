@@ -18,6 +18,10 @@ update "SERVERS" set "MAPNAME" = 'Playtime' where "NAME" = 'Playtime'
 ```
 Note: "MAPNAME" is the map name sent to the client, "NAME" is the name as seen in the "Server Name" field of the "Local Server" settings
 
+### Map image
+
+The map image must be a PNG file and should have the size 920x620. It's best to create a square map of 620x620 and add 150 pixels of border to the left and right.
+
 ### Map pack
 
 The map must be packed into a pack file.
@@ -74,6 +78,7 @@ You can also use a real web server to handle the downloads. Setup the server to 
 
 Make sure the client serverpacks mod is installed
 
-
+## Other sources
+http://forum.wurmonline.com/index.php?/topic/140169-how-to-get-the-map-to-show-up-on-server-side-vs-client-side/#comment-1438116
 
 
