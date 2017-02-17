@@ -133,7 +133,9 @@ function onPlayerLogin(player) {
 ```javascript
 var Logger = Packages.java.util.logging.Logger;
 function onPlayerMessage(communicator, message, title) {
-	var logger = "players." + communicator.getPlayer().getName().toLowerCase() + "." + title.replace(/^:/,"").toLowerCase();
+	var player = communicator.getPlayer().getName().toLowerCase();
+	var channel = title.replace(/^:/,"").toLowerCase();
+	var logger = "players." + player + "." + channel;
 	Logger.getLogger(logger).info(message);
 }
 ```
