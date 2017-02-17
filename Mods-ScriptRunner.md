@@ -29,7 +29,7 @@ The supported hooks are:
 
 The scripts will run once after the server has started.
 
-```
+```javascript
 var Server = Packages.com.wurmonline.server.Server;
 function onServerStarted() {
 } 
@@ -39,7 +39,7 @@ function onServerStarted() {
 
 The scripts will run every time a player logs in.
 
-```
+```javascript
 function onPlayerLogin(player) {
 	var name = player.getName();
 }
@@ -49,7 +49,7 @@ The scripts will run every time a player logs out.
 
 ### onPlayerLogout
 
-```
+```javascript
 function onPlayerLogout(player) {
 	var name = player.getName();
 }
@@ -59,7 +59,7 @@ function onPlayerLogout(player) {
 
 The scripts will run every time a player sends a chat message to the server. 
 
-```
+```javascript
 function onPlayerMessage(communicator, message, channel) {
 	var player = communicator.getPlayer();
 }
@@ -69,7 +69,7 @@ function onPlayerMessage(communicator, message, channel) {
 
 The scripts will run once when the server finished creating the item templates.
 
-```
+```javascript
 function onItemTemplatesCreated() {
 }
 ```
@@ -78,7 +78,7 @@ function onItemTemplatesCreated() {
 
 The scripts will run on each server loop which occur about once per second
 
-```
+```javascript
 function onServerPoll() {
 }
 ```
@@ -107,7 +107,7 @@ Default: false
 
 * Greeting the player on login
 
-```
+```javascript
 var ProtoConstants = Packages.com.wurmonline.shared.constants.ProtoConstants;
 function onPlayerLogin(player) {
 	var message = "Welcome to Wurm, " + player.getName() + "!";
@@ -117,7 +117,7 @@ function onPlayerLogin(player) {
 
 * Announcing the player login
 
-```
+```javascript
 var MessageServer = Packages.com.wurmonline.server.MessageServer;
 var ProtoConstants = Packages.com.wurmonline.shared.constants.ProtoConstants;
 function onPlayerLogin(player) {
@@ -130,7 +130,7 @@ function onPlayerLogin(player) {
 
 * Log all player messages
 
-```
+```javascript
 var Logger = Packages.java.util.logging.Logger;
 function onPlayerMessage(communicator, message, title) {
 	var logger = "players." + communicator.getPlayer().getName().toLowerCase() + "." + title.replace(/^:/,"").toLowerCase();
@@ -140,7 +140,8 @@ function onPlayerMessage(communicator, message, title) {
 
 * Shutdown the server right after startup
 This could be useful when running automated tests
-```
+
+```javascript
 var Server = Packages.com.wurmonline.server.Server;
 function onServerStarted() {
 	Server.getInstance().shutDown();
