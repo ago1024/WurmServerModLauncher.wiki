@@ -141,6 +141,7 @@ function onPlayerMessage(communicator, message, title) {
 ```
 
 * Shutdown the server right after startup
+
 This could be useful when running automated tests
 
 ```javascript
