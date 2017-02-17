@@ -94,9 +94,14 @@ Default: scriptrunner/scripts
 
 * HOOKNAME.refresh
 
-Looks for new and changed scripts whenever a hook is run. This can 
+When set to ``true``: Looks for new and changed scripts whenever a hook is run.
+This can have severe performance implications since all scripts must be parsed
+on each call.  This is can add a lot of lag when used with the ``onServerPoll``
+hook.
 
-
+This will also reset the context of the script. Status stored in a global variable
+from the previous run will be reset.
+Default: false
 
 ## Examples
 
