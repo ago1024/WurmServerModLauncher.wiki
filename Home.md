@@ -10,6 +10,7 @@ ModLauncher for WurmUnlimited and a set of mods
 * [[CropMod|Mods/CropMod]] Prevent crops from overgrowing
 * [[HarvestHelper|Mods/HarvestHelper]] Get exact season start times
 * [[InbreedWarning|Mods/InbreedWarning]] Receive a warning when breeding related animals
+* [[ScriptRunner|Mods/ScriptRunner]] Run script on various hooks
 * [[ServerPacks|Mods/ServerPacks]] Provides additional pack download service for mods
 * [[SpellMod|Mods/SpellMod]] Gives priests all spells and removes priest restrictions
 
