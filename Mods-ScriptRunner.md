@@ -18,7 +18,8 @@ between all scripts run on a hook call.
 
 The supported hooks are:
 
-* onServerStarted: The server has started and is ready to process connections
+* onServerStarted: The server has started and is ready to process connections (Called after startup)
+* onServerShutdown: The server is about to shutdown (Called before shutdown)
 * onPlayerLogin: The player has logged in
 * onPlayerLogout: The player has logged out
 * onPlayerMessage: The player sent a chat message to the server
@@ -102,6 +103,11 @@ hook.
 This will also reset the context of the script. Status stored in a global variable
 from the previous run will be reset.
 Default: false
+
+## Other mods
+
+Scriptrunner will scan all other mods for the same configuration keys and read
+scripts from the mods ``scripts/HOOKNAME`` folders.
 
 ## Examples
 
