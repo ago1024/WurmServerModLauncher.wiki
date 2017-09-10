@@ -1,6 +1,21 @@
 
 This page lists the available BML components and their attributes. Bold attributes are required. Attributes in italics are required to avoid NullPointerExceptions but can be empty
 
+# Structure
+
+BML is structured into hierarchical nodes. Each node has a type, any number of attributes and any number of child nodes.
+
+## Nodes
+
+A node without attributes and child nodes consists of only the type followed by a semicolon
+```
+type;
+```
+A node with attributes or child nodes consists of the type and the attributes and child nodes enclosed in curly braces. Attribute name and value are separated by the equals sign and are followed by a semicolon. The value must be enclosed in double quotation marks. The parser does not allow double quotation marks in attribute values.
+```
+type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
+```
+
 # BML Components
 * color: "r,g,b"
 * size: "width,height"
