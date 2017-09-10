@@ -1,38 +1,39 @@
+
 This page lists the available BML components and their attributes. Bold attributes are required. Attributes in italics are required to avoid NullPointerExceptions but can be empty
 
-=Components
+# BML Components
 * color: "r,g,b"
 * size: "width,height"
 
-==text
+## text
 * **text**
 * type: "italic", "bold", "bolditalic"
 * hover
 
-==header
+## header
 * **text**
 
-==label
+## label
 * **text**
 * hover
 
-==input
+## input
 * **id**
 * **onenter**
 * enabled: "true", "false"
 * text
 * maxchars
 
-== passthrough
+## passthrough
 * **id**
 * **text**
 
-==dropdown
+## dropdown
 * **id**
 * **options**: "value1,value2,value3"
 * default: index of default option
 
-==button
+## button
 * **id**
 * **text**
 * _confirm_
@@ -40,7 +41,7 @@ This page lists the available BML components and their attributes. Bold attribut
 * _hover_
 * default
 
-==radio
+## radio
 * **id**
 * **text**
 * _hover_
@@ -48,7 +49,7 @@ This page lists the available BML components and their attributes. Bold attribut
 * selected
 * enabled
 
-==checkbox
+## checkbox
 * **text**
 * _confirm_
 * _question_
@@ -58,12 +59,12 @@ This page lists the available BML components and their attributes. Bold attribut
 * selected
 * enabled
 
-==table
+## table
 * **cols**
 
 The table is filled with children until the last complete row is reached.
 
-== border
+##  border
 Border layout. Children are added in the following order:
 * North
 * West
@@ -71,30 +72,30 @@ Border layout. Children are added in the following order:
 * East
 * South
 
-==scroll
+## scroll
 * vertical: "true", "false"
 * horizontal: "true", "false"
 
-==varray
+## varray
 * rescale: "true", "false"
 
-==harray
+## harray
 * rescale: "true", "false"
 
-==left
+## left
 Align left
 
-==right
+## right
 Align right
 
-==center
+## center
 Align center
 
-==image
+## image
 * src
 * text: hover text
 
-==tree
+## tree
 * **id**
 * showheader
 * height
@@ -102,11 +103,11 @@ Align center
 
 "col" and "row" child nodes
 
-==col (when used directly in "tree")
+## col (when used directly in "tree")
 * **text**
 * width
 
-==row
+## row
 * **id**
 * **name**
 * hover
@@ -115,7 +116,7 @@ Align center
 
 "col" child nodes
 
-==col (when used in "row")
+## col (when used in "row")
 * **id*
 * **text**
 * checkbox
