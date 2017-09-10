@@ -38,6 +38,10 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 * enabled: "true", "false"
 * text
 * maxchars
+* maxlines
+* color
+* bgcolor
+* bgtexture
 
 ## passthrough
 * **id**
@@ -63,6 +67,7 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 * group
 * selected
 * enabled
+* hidden
 
 ## checkbox
 * **id**
@@ -74,6 +79,7 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 * hover
 * selected
 * enabled
+* color
 
 ## table
 * **cols**
