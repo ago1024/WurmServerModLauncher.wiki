@@ -1,5 +1,5 @@
 
-This page lists the available BML components and their attributes. Bold attributes are required. Attributes in italics are required to avoid NullPointerExceptions but can be empty
+This page lists the available BML components and their attributes. Bold attributes are required.
 
 # Structure
 
@@ -51,26 +51,27 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 ## button
 * **id**
 * **text**
-* _confirm_
-* _question_
-* _hover_
+* confirm
+* question
+* hover
 * default
 
 ## radio
 * **id**
 * **text**
-* _hover_
+* hover
 * group
 * selected
 * enabled
 
 ## checkbox
+* **id**
 * **text**
-* _confirm_
-* _question_
-* _unconfirm_
-* _unquestion_
-* _hover_
+* confirm
+* question
+* unconfirm
+* unquestion
+* hover
 * selected
 * enabled
 
@@ -136,6 +137,7 @@ Align center
 * **text**
 * checkbox
 * selected
+
 
 
 
