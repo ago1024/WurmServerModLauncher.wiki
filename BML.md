@@ -16,20 +16,6 @@ A node with attributes or child nodes consists of the type and the attributes an
 type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 ```
 
-# BML Components
-* color: "r,g,b"
-* size: "width,height"
-
-## text or label
-Styled text
-* **text**
-* type: "italic", "bold", "bolditalic"
-* hover
-
-## header
-Large text
-* **text**
-
 # Form data
 All form data elements have an ``id`` attribute. The contents or selection of the form data element is returned in the answer with key ``id``.
 
@@ -84,6 +70,20 @@ Dropdown list
 * selected
 * enabled
 * color
+
+# BML Components
+* color: "r,g,b"
+* size: "width,height"
+
+## text or label
+Styled text
+* **text**
+* type: "italic", "bold", "bolditalic"
+* hover
+
+## header
+Large text
+* **text**
 
 ## table
 * **cols**
