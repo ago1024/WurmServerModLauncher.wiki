@@ -114,7 +114,7 @@ Align right
 Align center
 
 ## image
-* src
+* src: pack resource or URL starting with http://
 * text: hover text
 
 ## tree
