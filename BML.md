@@ -20,19 +20,21 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 * color: "r,g,b"
 * size: "width,height"
 
-## text
+## text or label
+Styled text
 * **text**
 * type: "italic", "bold", "bolditalic"
 * hover
 
 ## header
+Large text
 * **text**
 
-## label
-* **text**
-* hover
+# Form data
+All form data elements have an ``id`` attribute. The contents or selection of the form data element is returned in the answer with key ``id``.
 
 ## input
+Text input
 * **id**
 * **onenter**
 * enabled: "true", "false"
@@ -44,10 +46,12 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 * bgtexture
 
 ## passthrough
+Data passed through the dialog. The entry is not displayed but returned in the answer.
 * **id**
-* **text**
+* **text**: value
 
 ## dropdown
+Dropdown list
 * **id**
 * **options**: "value1,value2,value3"
 * default: index of default option
@@ -84,7 +88,7 @@ type{attribute1="value";attribute2="value";child1;child2{attribute3="value"}}
 ## table
 * **cols**
 
-The table is filled with children until the last complete row is reached.
+The table is filled with children until the last complete row is done. I.e a table with 3 cols and 13 children will have 4 rows. The lonely entry on the last row is ignored.
 
 ##  border
 Border layout. Children are added in the following order:
@@ -114,7 +118,7 @@ Align right
 Align center
 
 ## image
-* src: pack resource or URL starting with http://
+* src: resource name or URL starting with http://
 * text: hover text
 
 ## tree
@@ -139,7 +143,7 @@ Align center
 "col" child nodes
 
 ## col (when used in "row")
-* **id*
+* **id**
 * **text**
 * checkbox
 * selected
