@@ -1,4 +1,4 @@
-# Dependecies
+# Dependencies
 
 With version 0.28 a dependency mechanism has been added to the modloader.
 Special entries in the modname.properties file control how the modloader loads and requires other mods.
@@ -21,6 +21,12 @@ There is no hard requirement for the other mods to be present. An unknown mod in
 A mod can be loaded on demand, i.e. it must be referenced by any mod which is not flagged as 'on demand'
 ``depend.ondemand=true``
 
+## Importing a mods classes
+A mod can import another mods classes if both use their own class loader (i.e. sharedClassLoader=false)
+``depend.import=modimport1,modimport2``
+
+The public classes and interfaces from the imported mod are then available for use in the importing mod.
+
 ## Common usecases
 
 ### Requirement for scriptrunner or serverpacks
@@ -30,6 +36,8 @@ A mod providing only a script or a serverpack should require 'scriptrunner' or '
 
 ### Library module dependencies
 Assuming there is a 'httpserver' library mod which is used by the 'serverpacks' mod. The 'httpserver' mod should not be loaded if it is unused
-``depends.ondemand=true``
-The 'serverpacks' mod would require 'httpserver'
-``depends.requires=httpserver``
+``depend.ondemand=true``
+The 'serverpacks' mod would import 'httpserver'
+``depend.import=httpserver``
+
+
