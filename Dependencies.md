@@ -22,7 +22,7 @@ A mod can be loaded on demand, i.e. it must be referenced by any mod which is no
 ``depend.ondemand=true``
 
 ## Importing a mods classes
-A mod can import another mods classes if both use their own class loader (i.e. sharedClassLoader=false)
+A mod can import another mods classes if both use their own class loader (i.e. sharedClassLoader=false; this is the default)
 ``depend.import=modimport1,modimport2``
 
 The public classes and interfaces from the imported mod are then available for use in the importing mod.
