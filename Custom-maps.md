@@ -20,7 +20,7 @@ Note: "MAPNAME" is the map name sent to the client, "NAME" is the name as seen i
 
 ### Map image
 
-The map image must be a PNG file and should have the size 920x620. It's best to create a square map of 620x620 and add 150 pixels of border to the left and right.
+The map image must be a PNG file and should have the size 920x620. It's best to create a square map of 620x620 and add 150 pixels of border to the left and right. The border my contain additional keys and information for the players.
 
 ### Map pack
 
@@ -30,21 +30,21 @@ The pack file must contain the map as "Playtime.png" and a file "mappings.txt" w
 ```
 map.playtime = Playtime.png
 ```
-Note: The key "map.playtime" must be all lowercase even if the map name may contain upper case letters.
+_Note: The key "map.playtime" must be all lowercase even if the map name may contain upper case letters._
 
-Compress the two files into a Zip archive named playtime.jar and place it in the mods/serverpacks folder
+Compress the two files into a Zip archive named playtime.jar and place it in the folder mods/myservermap.
 
 ### Server packs
 
-The server packs mod must be configured to pickup the pack with the map.
-Add "playtime.jar" to the "serverPacks" line in mods/serverpacks.config
+The server packs mod must be configured to pickup the pack with the map. This is best done by placing it in its own mod. Store this in mods/myservermap.properties:
 ```
+classname=org.gotti.wurmunlimited.modloader.SimpleMod
 serverPacks=playtime.jar
 ```
 
 Start the server. You should get a similar log message in "server.log"
 ```
-ServerPackMod: Added pack F18603CBAC21775433D54D832FC1EE3038A21AF3 for pack mods\serverpacks\playtime.jar
+ServerPackMod: Added pack F18603CBAC21775433D54D832FC1EE3038A21AF3 for pack mods\myservermap\playtime.jar
 ```
 
 ## Client
