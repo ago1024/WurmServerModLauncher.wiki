@@ -84,9 +84,13 @@ and the custom map should show up.
 
 ### The Download URL points to an internal server name
 
-* The server address for the serverpacks mod can be configured with the "publicServerAddress" setting.
+* The server address for the httpserver mod (previously for serverpacks mod) can be configured with the "publicServerAddress" setting in httpserver.config (or serverpacks.config).
 * The fixed port can be selected with the "serverPort" setting.
 * The interface for the serverpacks server can be selected with the "internalServerAddress" setting.
+
+### The Download URL contains http://0.0.0.0/...
+
+* Either set the servers external address to your computers IP address or use that IP address as "publicServerAddress" in the httpserver (or serverpacks) configuration.
 
 If the server is behind a firewall then create a port forwarding entry in the firewall and set "publicServerAddress" and "publicServerPort" accordingly.
 
