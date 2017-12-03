@@ -5,9 +5,27 @@ The following is a guide how to setup a custom map on a server called "Playtime"
 ## Server
 
 To enable a custom mod the server needs have
+* the servermap mod
+* the serverpacks and httpserver mod
+
+or 
+
 * a custom map name
 * a pack with the map
-* the serverpacks mod
+* the serverpacks and httpserver mod
+
+### Servermap mod
+
+The mod uses an existing mapdump or creates a mapdump on server start and prepares a server pack with the map for the clients.
+
+The mod has two options:
+* addServerMapPack: set to ``true`` (the default) to have the mod create and activate the server pack. Setting this option to ``false`` will effectively disable the mod.
+* renderServerMap: set to ``true`` (the default) to create a map dump on server start. Set to ``false`` to use pre-rendered map dumps only. The mod looks for pre-rendered mapdumps in
+  * _MAPDIR_\\_MAPNAME_.png (e.g. Adventure\heavenord.png)
+  * _MAPDIR_\\render.png
+  * mapdump.png (in the wurm server main folder, can be created with #savemapdump)
+
+_NOTE_: This should be enough to have the server map ready. If it does not show up check the _trouble shooting_ section.
 
 ### Custom map name
 
@@ -36,7 +54,7 @@ Compress the two files into a Zip archive named playtime.jar and place it in the
 
 ### Server packs
 
-The server packs mod must be configured to pickup the pack with the map. This is best done by placing it in its own mod. Store this in mods/myservermap.properties:
+The serverpacks mod must be configured to pickup the pack with the map. This is best done by placing it in its own mod. Store this in mods/myservermap.properties:
 ```
 classname=org.gotti.wurmunlimited.modloader.SimpleMod
 serverPacks=playtime.jar
