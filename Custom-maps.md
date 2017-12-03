@@ -32,7 +32,7 @@ _NOTE_: This should be enough to have the server map ready. If it does not show 
 The map name is set in the table "SERVERS" in wurmlogin.db.
 
 ```
-update "SERVERS" set "MAPNAME" = 'Playtime' where "NAME" = 'Playtime'
+update "SERVERS" set "MAPNAME" = 'Playtime' where local = 1
 ```
 Note: "MAPNAME" is the map name sent to the client, "NAME" is the name as seen in the "Server Name" field of the "Local Server" settings
 
