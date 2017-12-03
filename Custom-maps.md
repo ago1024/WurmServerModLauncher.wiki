@@ -88,13 +88,13 @@ and the custom map should show up.
 * The fixed port can be selected with the "serverPort" setting.
 * The interface for the serverpacks server can be selected with the "internalServerAddress" setting.
 
-### The Download URL contains http://0.0.0.0/...
-
-* Either set the servers external address to your computers IP address or use that IP address as "publicServerAddress" in the httpserver (or serverpacks) configuration.
-
 If the server is behind a firewall then create a port forwarding entry in the firewall and set "publicServerAddress" and "publicServerPort" accordingly.
 
 You can also use a real web server to handle the downloads. Setup the server to handle all pack download urls and set "publicServerAddress" and "publicServerPort" to the web server.
+
+### The Download URL contains http://0.0.0.0/...
+
+* Either set the servers external address to your computers IP address or use that IP address as "publicServerAddress" in the httpserver (or serverpacks) configuration.
 
 ### The console log message is not shown in the client
 
