@@ -69,7 +69,7 @@ ServerPackMod: Added pack F18603CBAC21775433D54D832FC1EE3038A21AF3 for pack mods
 
 The client needs the "serverpacks" mod and the "custommap" mod
 
-Serverpacks is required to fetch the map from the server, custommap is required for the client to not discard maps with a different name than the default Wurm Unlimited map names.
+Serverpacks is required to fetch the map from the server, custommap is required for the client to not discard maps with a different name than the default Wurm Unlimited map names. Both mods are enabled by default when using the client modloader v0.7 and later.
 
 No further configuration is required on the clients.
 
