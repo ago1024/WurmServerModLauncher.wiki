@@ -32,9 +32,9 @@ Demo status (conversions of other mods for demonstration and testing purposes):
 
 ## Writing mods
 
-* [[Getting started]] with mods
+* [[Getting started|GettingStarted]] with mods
 * [[ModStructure]] Hot to setup mods
-* [[Mod dependencies]]
+* [[Mod dependencies|Dependencies]]
 * [[Callback API]]
 * [[Actions|Mods/Actiondemo]]
 * [[BML structure (dialogs)|BML]]
