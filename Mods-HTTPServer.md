@@ -6,16 +6,20 @@ Provide a HTTP Server to server files to clients
 
 [[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/httpserver/src/dist/httpserver.config]]
 
-* serverPort: Set a fixed port. If no port is selected a random free port will be used (default unset)
-* publicServerAddress: Announce a different server name or IP address to client (default unset)
+* serverPort: Set a fixed port
+
+   By default a random free port will be used.
+   Set this to a fixed free port to allow creating firewall rules
+
+* publicServerAddress: Set the announced server name or address for download links
 
   By default the setting "External Server IP Address" will be used for pack URLs.
-  This setting may be required when doing port forwarding in the router
+  The external address may not be reachable from clients if the server runs behind a firewall or port forwarding is used. This setting may be required when doing port forwarding in the router
 
-* publicServerPort: Announce a different server port to the client (default unset)
+* publicServerPort: Set the announced server port for download links
 
   By default the serverPort or the automaticly choosen port will be used.
-  This setting may be required when doing port forwarding in the router
+  The port selected in serverPort may not be reachable when the server runs behind a firewall or when using port forwarding. This setting may be required when doing port forwarding in the router
 
 * internalServerAddress: Bind the HTTP server to a specific interface (default unset)
   
