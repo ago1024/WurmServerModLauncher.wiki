@@ -30,3 +30,14 @@ Demo status (conversions of other mods for demonstration and testing purposes):
 * [[HitchingPost|Mods/HitchingPost]] Arkoniks Hitching post mod
 * [[ActionDemo|Mods/ActionDemo]] Demo for showcasing ModActions
 
+## Writing mods
+
+* [[Getting started]]
+* [[How mods are setup and loaded by the modloader|ModStructure]]
+* [[Mod dependencies]]
+* [[Callback API]]
+* [[Actions|Mods/Actiondemo]]
+* [[BML structure (dialogs)|BML]]
+
+* [[Item and creature ids]]
+
