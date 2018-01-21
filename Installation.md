@@ -44,3 +44,7 @@ The update the modloader and all bundled mods perform the installation steps for
 * Run patcher.bat or patcher.sh
 
 The bundleds mods are updated with the modloader and need no separate update. Mods not included with the modloader may require a separate update.
+
+## Troubleshooting
+
+If the server will not start create an [[issue|https://github.com/ago1024/WurmServerModLauncher/issues] and attach "server.log" from the server folder. You can also post the problem in the [[thread|https://forum.wurmonline.com/index.php?/topic/133085-released-server-mod-loader-priest-crops-seasons-server-packs-bag-of-holding]] on the WurmUnlimited forums. You can upload the log to a service like [[PasteBin|https://pastebin.com/]] and include a link to the log in the post.
