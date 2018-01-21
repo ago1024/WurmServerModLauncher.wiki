@@ -6,7 +6,6 @@ Serve a pre-rendered or the current server map to clients
 
 [[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/servermap/src/dist/servermap.config]]
 
-# Add the serverpack with the map. Changing this to false will effectively deactivate the mod
 * addServerMapPack: Add the serverpack with the map (default true)
 
   Changing this to false will effectively deactivate the mod
