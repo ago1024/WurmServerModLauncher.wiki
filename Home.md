@@ -32,12 +32,11 @@ Demo status (conversions of other mods for demonstration and testing purposes):
 
 ## Writing mods
 
-* [[Getting started]]
-* [[How mods are setup and loaded by the modloader|ModStructure]]
+* [[Getting started]] with mods
+* [[ModStructure]] Hot to setup mods
 * [[Mod dependencies]]
 * [[Callback API]]
 * [[Actions|Mods/Actiondemo]]
 * [[BML structure (dialogs)|BML]]
-
 * [[Item and creature ids]]
 
