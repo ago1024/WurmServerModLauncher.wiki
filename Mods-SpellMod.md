@@ -2,6 +2,10 @@
 
 The SpellMod changes priest and spell restrictions.
 
+## Configuration
+
+[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/spellmod/src/dist/spellmod.config]]
+
 ## Improve and continue restrictions
 
 The improve and continue restrictions for priests are removed. There is no option to keep those restrictions in place.
@@ -40,7 +44,3 @@ The praying delay of 20 minutes can be removed with the option ``noPrayerDelay``
 noPrayerDelay=true
 unlimitedPrayers=true
 ```
-
-## Configuration
-
-[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/spellmod/src/dist/spellmod.config]]
