@@ -1,0 +1,29 @@
+# Installation
+
+## Modloader
+
+* Download server-modlauncher-VERSION.zip from https://github.com/ago1024/WurmServerModLauncher/releases/latest
+* Unzip server-modlauncher-VERSION.zip into the servers root directory
+* Run patcher.bat or patcher.sh
+
+## Mods
+
+Although the modloader package contains all mods they are not enabled by default. To enable a specific mod download MODNAME-VERSION.zip from https://github.com/ago1024/WurmServerModLauncher/releases/latest and unzip it into the servers root directory
+
+This will add a file mods\MODNAME.properties which enables the mod
+
+## Configuring
+
+You can configure mods by editing the file mods/MODNAME.config. This file is created with a template when the server is first started with a new mod present. The templates are also linked in the individual mod documentation pages.
+
+Lines starting with "#" are comments and are ignored. The default options in the configuration template are all marked with a "#" and are not effective. To set the option remove the "#" and change the value after the "=" sign.
+
+## Updating
+
+The update the modloader and all bundled mods perform the installation steps for the modloader
+
+* Download server-modlauncher-VERSION.zip from https://github.com/ago1024/WurmServerModLauncher/releases/latest
+* Unzip server-modlauncher-VERSION.zip into the servers root directory
+* Run patcher.bat or patcher.sh
+
+The bundleds mods are updated with the modloader and need no separate update. Mods not included with the modloader may require a separate update.
