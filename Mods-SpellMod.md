@@ -15,7 +15,7 @@ The improve and continue restrictions for priests are removed. There is no optio
 The specific faith restrictions like paving or mining are removed if the option ``removePriestRestrictions`` is not set to false.
 
 ```
-removePriestRestrictions=false
+removePriestRestrictions=true
 ```
 
 ## Available spells
@@ -24,8 +24,8 @@ A priest has access to all spells if the option ``allowAllSpells`` is not set fa
 A priest has access to all spells of its light if the option ``allowLightSpells`` is not set to false.
 
 ```
-allowAllSpells=false
-allowLightSpells=false
+allowAllSpells=true
+allowLightSpells=true
 ```
 
 ## Favor costs
