@@ -6,7 +6,7 @@ The mod has been sponsored by [Razors Edge (Ages of Urath Saga) ](http://forum.w
 
 ## Configuration
 
-[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/v0.32.2/modules/mods/announcer/src/dist/announcer.config]]
+[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/announcer/src/dist/announcer.config]]
 
 * announcePlayers: enables or disables player login announcement (default true)
 * announcePlayerLogout: enables of disabled player logout announcement (default true)
