@@ -40,3 +40,7 @@ The praying delay of 20 minutes can be removed with the option ``noPrayerDelay``
 noPrayerDelay=true
 unlimitedPrayers=true
 ```
+
+## Configuration
+
+[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/spellmod/src/dist/spellmod.config]]
