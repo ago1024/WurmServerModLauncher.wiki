@@ -2,7 +2,9 @@
 
 The mod adds the "Bag of Holding" spell which magicly enlarges container on the inside.
 
-The mod has the following configuration options:
+## Configuration
+
+[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/bagofholding/src/dist/bagofholding.config]]
 
 * spellCost: Favor costs of the spell (default 30)
 * spellDifficulty: Difficulty of the spell (default 20, same as courier=
