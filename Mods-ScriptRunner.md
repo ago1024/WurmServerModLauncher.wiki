@@ -86,6 +86,8 @@ function onServerPoll() {
 
 ## Configuration
 
+[[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/scriptrunner/src/dist/scriptrunner.config]]
+
 Configuration options can be added to ``mods/scriptrunner.config``.
 
 * scriptsFolder
