@@ -22,3 +22,5 @@ Provide a HTTP Server to server files to clients
   Can be 0.0.0.0 to bind to all interfaces. Default is external ip in server settings.
 
 * maxThreads: Maximum number of threads to serve downloads in parallel (default 50)
+
+Also see [[custom maps]] for troubleshooting advice
