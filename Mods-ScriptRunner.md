@@ -115,6 +115,7 @@ scripts from the mods ``scripts/HOOKNAME`` folders.
 
 * Greeting the player on login
 
+via event message
 ```javascript
 var ProtoConstants = Packages.com.wurmonline.shared.constants.ProtoConstants;
 function onPlayerLogin(player) {
@@ -122,6 +123,18 @@ function onPlayerLogin(player) {
 	player.getCommunicator().sendSafeServerMessage(message, ProtoConstants.M_SYSTEM);
 }
 ```
+
+via PM
+```javascript
+function onPlayerLogin(player) {
+	function showPM(message) {
+		player.showPM("Server", "Server Info", message, false);
+	}
+	showPM("Hello " + play.getName() + "!");
+	showPM("Welcome to our server.");
+}
+```
+
 
 * Announcing the player login
 
