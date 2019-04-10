@@ -37,7 +37,7 @@ announcePlayerLogout=false
 
 ## Updating
 
-The update the modloader and all bundled mods perform the installation steps for the modloader
+To update the modloader and all bundled mods perform the installation steps for the modloader
 
 * Download server-modlauncher-VERSION.zip from https://github.com/ago1024/WurmServerModLauncher/releases/latest
 * Unzip server-modlauncher-VERSION.zip into the servers root directory
