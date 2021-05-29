@@ -6,13 +6,9 @@ The SpellMod changes priest and spell restrictions.
 
 [[Configuration sample|https://github.com/ago1024/WurmServerModLauncher/blob/master/modules/mods/spellmod/src/dist/spellmod.config]]
 
-## Improve and continue restrictions
+## Priest restrictions
 
-The improve and continue restrictions for priests are removed. There is no option to keep those restrictions in place.
-
-## Specific faith restrictions
-
-The specific faith restrictions like paving or mining are removed if the option ``removePriestRestrictions`` is not set to false.
+The improve restrictions and specific faith restrictions like paving or mining are removed if the option ``removePriestRestrictions`` is not set to false.
 
 ```
 removePriestRestrictions=true
