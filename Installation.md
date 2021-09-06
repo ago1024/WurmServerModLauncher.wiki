@@ -43,7 +43,7 @@ To update the modloader and all bundled mods perform the installation steps for 
 * Unzip server-modlauncher-VERSION.zip into the servers root directory
 * Run patcher.bat or patcher.sh
 
-The bundleds mods are updated with the modloader and need no separate update. Mods not included with the modloader may require a separate update.
+The bundled mods are updated with the modloader and need no separate update. Mods not included with the modloader may require a separate update.
 
 ## Troubleshooting
 
